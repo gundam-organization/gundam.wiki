@@ -1,3 +1,3 @@
 Welcome to the gundam wiki! 
 
-See the Design Page for a list of RFCs discussions.
+See the [Design Proposals](../Design-Proposals) page for a list of RFC discussions.
